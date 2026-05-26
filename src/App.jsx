@@ -41,9 +41,9 @@ export default function App() {
     return saved ? JSON.parse(saved) : {
       name: 'Job Hunter',
       email: 'hunter@example.com',
-      supabaseUrl: '',
-      supabaseAnonKey: '',
-      stripePublishableKey: '',
+      supabaseUrl: 'https://uosksxbnavkxeygottah.supabase.co',
+      supabaseAnonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVvc2tzeGJuYXZreGV5Z290dGFoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzk3Mzc0NDUsImV4cCI6MjA5NTMxMzQ0NX0.6vaxwpV7TTBFRERkXFjiMqmfiGGCn52rgscp3vTPfmk',
+      stripePublishableKey: 'pk_test_51Tb7dEBcF0qfuc5OK5SkbePdKGFFRwy4WEmfZ5c8wUHNWvgKQJaETC6OegPrgWF4oEfzG1RhVjkCJY7Pj82000dF002PsfMBMz',
       stripeSecretKey: '',
       stripePaymentLink: ''
     };
@@ -158,10 +158,13 @@ export default function App() {
             <>
               <a href="#features" className="text-xs font-semibold hover:text-white transition">Features</a>
               <a href="#pricing" className="text-xs font-semibold hover:text-white transition">Pricing</a>
-              <button onClick={() => setView('login')} className="btn btn-ghost text-xs font-semibold px-4 py-2">
-                Sign In
+              <button 
+                onClick={() => setView('login')} 
+                className="btn border border-emerald-500/30 bg-emerald-500/10 text-emerald-400 hover:bg-emerald-500/20 text-xs font-bold px-4.5 py-2.5 rounded-lg transition-all shadow-md shadow-emerald-500/5"
+              >
+                Sign In to Console
               </button>
-              <button onClick={() => setView('app')} className="btn btn-primary text-xs py-2 px-4">
+              <button onClick={() => setView('app')} className="btn btn-primary text-xs py-2.5 px-4 font-bold">
                 Console Dashboard
               </button>
             </>
